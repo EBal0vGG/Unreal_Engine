@@ -1,0 +1,16 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+*.xcodeproj/
+*.xcworkspace/
+*.dSYM/
+*.log
+.DS_Store
+._*
+Thumbs.db
